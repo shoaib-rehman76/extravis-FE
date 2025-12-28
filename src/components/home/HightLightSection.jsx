@@ -42,60 +42,60 @@ const HightLightSection = () => {
         ref={sectionRef}
         className="flex items-center justify-between flex-col gap-4"
       >
-        <h2 className="text-center text-[1.9rem] font-[500] mb-6">
+        <h2 className="text-center text-2xl sm:text-3xl lg:text-[1.9rem] font-[500] mb-4 lg:mb-6 px-4">
           Extravis Highlights
         </h2>
-        <div className="w-full">
-          <div className="flex items-center justify-between gap-5 w-[80%] mx-auto">
+        <div className="w-full px-4 lg:px-0">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-5 w-full lg:w-[80%] mx-auto">
             <div className="flex flex-col items-center justify-center">
-              <div className="flex items-center h-[20px] mb-4 gap-1 !p-0">
-                <GoPeople className="w-6 h-6 mt-1" />
+              <div className="flex items-center h-[20px] mb-3 lg:mb-4 gap-1 !p-0">
+                <GoPeople className="w-5 h-5 lg:w-6 lg:h-6 mt-1" />
                 <div>
-                  <h3 className="text-[2.7rem] font-[600]">
+                  <h3 className="text-3xl sm:text-4xl lg:text-[2.7rem] font-[600]">
                     {isVisible && <CountUp end={20} duration={2.5} />}+
                   </h3>
                 </div>
               </div>
-              <small className="text-[1rem] font-[400] m-0 p-0">
+              <small className="text-xs sm:text-sm lg:text-[1rem] font-[400] m-0 p-0 text-center">
                 Enterprise Customers
               </small>
             </div>
             <div className="flex flex-col items-center justify-center">
               <div className="flex items-center h-[20px] mb-3 gap-1 !p-0">
-                <GiProgression className="w-6 h-6 mt-1" />
+                <GiProgression className="w-5 h-5 lg:w-6 lg:h-6 mt-1" />
                 <div>
-                  <h3 className="text-[2.8rem] font-[600]">
+                  <h3 className="text-3xl sm:text-4xl lg:text-[2.8rem] font-[600]">
                     {isVisible && <CountUp end={30} duration={2.5} />}+
                   </h3>
                 </div>{" "}
               </div>
-              <small className="text-[1rem] font-[400] m-0 p-0">
+              <small className="text-xs sm:text-sm lg:text-[1rem] font-[400] m-0 p-0 text-center">
                 Flagship Products
               </small>
             </div>
             <div className="flex flex-col items-center justify-center">
               <div className="flex items-center h-[20px] mb-3 gap-1 !p-0">
-                <BsBox className="w-6 h-6 mt-1" />
+                <BsBox className="w-5 h-5 lg:w-6 lg:h-6 mt-1" />
                 <div>
-                  <h3 className="text-[2.8rem] font-[600]">
+                  <h3 className="text-3xl sm:text-4xl lg:text-[2.8rem] font-[600]">
                     {isVisible && <CountUp end={10} duration={2.5} />}
                   </h3>
                 </div>{" "}
               </div>
-              <small className="text-[1rem] font-[400] m-0 p-0">
+              <small className="text-xs sm:text-sm lg:text-[1rem] font-[400] m-0 p-0 text-center">
                 Client Retention
               </small>
             </div>
             <div className="flex flex-col items-center justify-center">
               <div className="flex items-center h-[20px] mb-3 gap-1 !p-0">
-                <FaRegCircleCheck className="w-6 h-6 mt-1 " />
+                <FaRegCircleCheck className="w-5 h-5 lg:w-6 lg:h-6 mt-1 " />
                 <div>
-                  <h3 className="text-[2.8rem] font-[600]">
+                  <h3 className="text-3xl sm:text-4xl lg:text-[2.8rem] font-[600]">
                     {isVisible && <CountUp end={98} duration={2.5} />}%
                   </h3>
                 </div>{" "}
               </div>
-              <small className="text-[1rem] font-[400] m-0 p-0">
+              <small className="text-xs sm:text-sm lg:text-[1rem] font-[400] m-0 p-0 text-center">
                 Strategic Partners
               </small>
             </div>

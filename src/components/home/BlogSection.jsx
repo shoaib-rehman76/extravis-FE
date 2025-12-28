@@ -35,11 +35,11 @@ const BlogSection = () => {
     return (
         <ContentWrapper>
             <div className="py-10">
-                <div className="text-center mb-12">
-                    <h2 className="text-[2.2rem] font-[700] text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-500 mb-4 inline-block">
+                <div className="text-center mb-8 lg:mb-12 px-4">
+                    <h2 className="text-2xl sm:text-3xl lg:text-[2.2rem] font-[700] text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-500 mb-4 inline-block">
                         From Our Blog
                     </h2>
-                    <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+                    <p className="text-gray-400 text-sm sm:text-base lg:text-lg max-w-2xl mx-auto">
                         Stay updated with the latest trends, insights, and best practices in SaaS technology
                     </p>
                 </div>
@@ -87,8 +87,8 @@ const BlogSection = () => {
                     ))}
                 </div>
 
-                <div className="text-center">
-                    <button className="btn-primary-gradient px-8 py-3 rounded-full text-white font-semibold shadow-lg shadow-purple-900/20 hover:shadow-purple-900/40 hover:scale-105 transition-all duration-300">
+                <div className="text-center px-4">
+                    <button className="btn-primary-gradient px-6 sm:px-8 py-3 rounded-full text-white font-semibold shadow-lg shadow-purple-900/20 hover:shadow-purple-900/40 hover:scale-105 transition-all duration-300 text-sm sm:text-base w-full sm:w-auto">
                         View All Blogs
                     </button>
                 </div>

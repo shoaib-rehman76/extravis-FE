@@ -14,7 +14,7 @@ export const Home = () => {
   return (
     <>
       <HeroSection />
-      <div className="w-full mt-[18rem]">
+      <div className="w-full sm:mt-[15rem] ">
         <TruestLeader />
       </div>
       <div className="my-10">
