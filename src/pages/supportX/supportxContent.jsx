@@ -31,7 +31,7 @@ export const supportxContent = {
     ),
     description: "Transform your IT support operations with intelligent ticketing, SLA automation, real-time collaboration, and enterprise-grade control.",
     buttonText: "Get Started",
-    secondaryButtonText: "Talk to our sales team",
+    // secondaryButtonText: "Talk to our sales team",
     backgroundImage: "../assets/montex/hero-bg.png",
     heroImage: "../assets/supportx/hero-img-supportx.png",
   },

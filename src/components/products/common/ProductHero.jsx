@@ -7,6 +7,8 @@ const ProductHero = ({
   description, 
   buttonText, 
   onButtonClick,
+  secondaryButtonText,
+  onSecondaryButtonClick,
   backgroundImage,
   heroImage,
   featureTags = []
@@ -40,14 +42,22 @@ const ProductHero = ({
             {description}
           </p>
           
-          {/* Desktop Button */}
-          <div data-aos="fade-up" data-aos-delay="300" className="hidden lg:block">
+          {/* Desktop Buttons */}
+          <div data-aos="fade-up" data-aos-delay="300" className="hidden lg:flex gap-4">
             <button 
               onClick={onButtonClick}
-              className="px-8 py-3 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-500 hover:to-blue-500 text-white rounded-lg font-medium transition-all transform hover:scale-105 shadow-lg shadow-purple-500/50"
+              className="min-w-[200px] px-8 py-3 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-500 hover:to-blue-500 text-white rounded-full font-medium transition-all transform hover:scale-105 justify-center text-center"
             >
               {buttonText} 
             </button>
+            {secondaryButtonText && (
+               <button 
+               onClick={onSecondaryButtonClick}
+               className="min-w-[200px] px-8 py-3 bg-transparent border border-white/30 hover:bg-white/10 text-white rounded-full font-medium transition-all transform hover:scale-105  justify-center text-center"
+             >
+               {secondaryButtonText} 
+             </button>
+            )}
           </div>
         </div>
         
@@ -78,14 +88,22 @@ const ProductHero = ({
           </div> */}
         </div>
 
-        {/* Mobile Button - Placed after image for mobile layout */}
-        <div data-aos="fade-up" className="lg:hidden w-full flex justify-center mt-4">
+        {/* Mobile Buttons */}
+        <div data-aos="fade-up" className="lg:hidden w-full flex flex-row justify-center gap-3 mt-4">
           <button 
             onClick={onButtonClick}
-            className="w-full sm:w-auto px-8 py-3 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-500 hover:to-blue-500 text-white rounded-lg font-medium transition-all shadow-lg shadow-purple-500/50"
+            className="flex-1 min-w-0 px-3 py-3 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-500 hover:to-blue-500 text-white rounded-lg font-medium transition-all justify-center text-center text-sm sm:text-base"
           >
             {buttonText} →
           </button>
+          {secondaryButtonText && (
+            <button 
+            onClick={onSecondaryButtonClick}
+            className="flex-1 min-w-0 px-3 py-3 bg-transparent border border-white/30 hover:bg-white/10 text-white rounded-lg font-medium transition-all justify-center text-center text-sm sm:text-base"
+          >
+            {secondaryButtonText} →
+          </button>
+          )}
         </div>
       </div>
     </Wrapper>

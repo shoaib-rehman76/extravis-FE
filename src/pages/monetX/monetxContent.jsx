@@ -22,7 +22,7 @@ export const monetxContent = {
     ),
     description: "Unify visibility, automate operations, and optimize performance across hybrid, multi-cloud, and on-premise networks with AI-driven intelligence.",
     buttonText: "Let’s Begin",
-    secondaryButtonText: "Schedule a Custom Demo",
+    secondaryButtonText: "Download Datasheet",
     backgroundImage: "../assets/montex/hero-bg.png",
     heroImage: "../assets/montex/hero-img.png",
     // featureTags: [

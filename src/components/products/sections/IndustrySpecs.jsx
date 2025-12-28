@@ -24,7 +24,7 @@ const IndustrySpecs = ({ title, highlight, tabs }) => {
   const PrevArrow = ({ onClick }) => (
     <button
       onClick={onClick}
-      className="w-12 h-12 rounded-full border border-purple-500/50 flex items-center justify-center text-purple-400 hover:bg-purple-500/20 hover:text-white transition-all z-10"
+      className="w-12 h-12 rounded-full border border-purple-500 flex items-center justify-center text-purple-400 hover:bg-purple-500/20 hover:text-white transition-all z-10"
       aria-label="Previous"
     >
       <FaArrowLeft />
@@ -54,8 +54,8 @@ const IndustrySpecs = ({ title, highlight, tabs }) => {
   const renderContentCard = (content) => (
     <div className="p-8 rounded-2xl bg-[#0a0a1a] border border-purple-500/20 h-full">
       <div className="flex items-center gap-3 mb-4">
-        <span className="text-3xl">{content.icon}</span>
-        <h3 className="text-2xl font-bold text-purple-500/20">{content.title}</h3>
+        <span className="text-3xl text-purple-500">{content.icon}</span>
+        <h3 className="text-2xl font-bold text-purple-500">{content.title}</h3>
       </div>
       <p className="text-gray-400 mb-6 leading-relaxed">
         {content.description}

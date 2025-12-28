@@ -14,7 +14,11 @@ import { monetxContent } from './monetxContent.jsx';
 const MontexProductPage = () => {
   return (
     <div className="bg-[#090A0C] min-h-screen text-white">
-      <ProductHero {...monetxContent.hero} onButtonClick={() => {}} />
+      <ProductHero 
+        {...monetxContent.hero} 
+        onButtonClick={() => {}} 
+        onSecondaryButtonClick={() => window.open('https://extravis.co/monetx/datasheet.pdf', '_blank')}
+      />
 
       <ModernNetworks {...monetxContent.modernNetworks} />
 
